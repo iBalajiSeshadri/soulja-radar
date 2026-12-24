@@ -80,10 +80,10 @@ Alex Singleton,LB,DEN,167.9,alex singleton,1.0,264.0,264.0,27.075000000000017,Ti
 Nakobe Dean,LB,LV,167.01250000000002,nakobe dean,1.0,159.0,159.0,26.18750000000003,Tier 1,79
 Jordyn Brooks,LB,MIA,166.91250000000002,jordyn brooks,1.0,136.0,136.0,26.087500000000034,Tier 1,80
 Minnesota Vikings,DEF,MIN,220.0,minnesota vikings,1.0,153.0,78.5,26.0,Tier 2,81
-Bobby Jamison-Travis,DL,NYG,125.0,bobby jamisontravis,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,82
+Keith Cooper Jr.,DL,MIA,125.0,keith cooper,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,82
 David Onyemata,DL,NYJ,125.0,david onyemata,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,83
-Keith Cooper Jr.,DL,MIA,125.0,keith cooper,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,84
-Elijah Simmons,DL,TB,125.0,elijah simmons,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,85
+Elijah Simmons,DL,TB,125.0,elijah simmons,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,84
+Bobby Jamison-Travis,DL,NYG,125.0,bobby jamisontravis,1.0,9999999.0,9999999.0,25.51249999999999,Tier 1,85
 Kyle Pitts Sr.,TE,ATL,202.8,kyle pitts,1.0,67.0,36.0,22.350000000000023,Tier 4,86
 Nick Bolton,LB,KC,162.275,nick bolton,1.0,165.0,165.0,21.450000000000017,Tier 1,87
 Los Angeles Chargers,DEF,LAC,215.0,los angeles chargers,1.0,154.0,80.5,21.0,Tier 2,88
@@ -139,14 +139,14 @@ Jacob Rodriguez,LB,MIA,141.75,jacob rodriguez,1.0,292.0,292.0,0.9250000000000114
 Tuli Tuipulotu,DL,LAC,100.0125,tuli tuipulotu,1.0,210.0,210.0,0.5249999999999915,Tier 2,138
 T.J. Hockenson,TE,MIN,180.9,tj hockenson,1.0,128.0,75.5,0.45000000000001705,Tier 5,139
 Jordan Battle,DB,CIN,125.60000000000001,jordan battle,1.0,366.0,366.0,0.012500000000002842,Tier 3,140
-Greg Rousseau,DL,BUF,99.48750000000001,greg rousseau,1.0,261.0,261.0,0.0,Tier 2,141
-Baltimore Ravens,DEF,BAL,194.0,baltimore ravens,1.0,159.0,86.0,0.0,Tier 3,142
-Kyle Monangai,RB,CHI,159.40000000000003,kyle monangai,2.0,61.0,49.0,0.0,Tier 5,143
-Jacoby Brissett,QB,BAL,160.5,jacoby brissett,1.0,203.0,115.5,0.0,Tier 5,144
-Hunter Henry,TE,NE,180.45,hunter henry,1.0,92.0,53.0,0.0,Tier 5,145
-Jeremy Chinn,DB,LV,125.5875,jeremy chinn,1.0,275.0,275.0,0.0,Tier 3,146
-Courtland Sutton,WR,DEN,138.9,courtland sutton,3.0,72.0,52.0,0.0,Tier 5,147
-Jamien Sherwood,LB,NYJ,140.825,jamien sherwood,1.0,161.0,161.0,0.0,Tier 3,148
+Hunter Henry,TE,NE,180.45,hunter henry,1.0,92.0,53.0,0.0,Tier 5,141
+Jamien Sherwood,LB,NYJ,140.825,jamien sherwood,1.0,161.0,161.0,0.0,Tier 3,142
+Jeremy Chinn,DB,LV,125.5875,jeremy chinn,1.0,275.0,275.0,0.0,Tier 3,143
+Greg Rousseau,DL,BUF,99.48750000000001,greg rousseau,1.0,261.0,261.0,0.0,Tier 2,144
+Courtland Sutton,WR,DEN,138.9,courtland sutton,3.0,72.0,52.0,0.0,Tier 5,145
+Jacoby Brissett,QB,BAL,160.5,jacoby brissett,1.0,203.0,115.5,0.0,Tier 5,146
+Baltimore Ravens,DEF,BAL,194.0,baltimore ravens,1.0,159.0,86.0,0.0,Tier 3,147
+Kyle Monangai,RB,CHI,159.40000000000003,kyle monangai,2.0,61.0,49.0,0.0,Tier 5,148
 Jessie Bates III,DB,JAX,125.2625,jessie bates,1.0,297.0,297.0,-0.32500000000000284,Tier 3,149
 Carnell Tate,WR,TEN,138.5,carnell tate,1.0,61.0,48.5,-0.4000000000000057,Tier 5,150
 Quentin Lake,DB,LAR,124.41250000000002,quentin lake,1.0,385.0,385.0,-1.174999999999983,Tier 3,151
@@ -161,64 +161,64 @@ Matthew Golden,WR,GB,136.00000000000003,matthew golden,2.0,118.0,82.5,-2.8999999
 Rico Dowdle,RB,PIT,156.2,rico dowdle,2.0,65.0,48.5,-3.2000000000000455,Tier 5,160
 Kaden Elliss,LB,NO,137.6125,kaden elliss,1.0,269.0,269.0,-3.2124999999999773,Tier 4,161
 George Karlaftis,DL,KC,95.2125,george karlaftis,1.0,376.0,376.0,-4.275000000000006,Tier 3,162
-Chris McClellan,DL,GB,95.0,chris mcclellan,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,163
-Anthony Campbell,DL,GB,95.0,anthony campbell,2.0,685.0,685.0,-4.487500000000011,Tier 3,164
-Aaron Hall,DL,CAR,95.0,aaron hall,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,165
-Domonique Orange,DL,MIN,95.0,domonique orange,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,166
-Levi Onwuzurike,DL,DET,95.0,levi onwuzurike,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,167
-George Gumbs Jr.,DL,IND,95.0,george gumbs,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,168
-Darrell Jackson Jr.,DL,NYJ,95.0,darrell jackson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,169
-DeWayne Carter,DL,BUF,95.0,dewayne carter,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,170
-Leonard Taylor III,DL,NE,95.0,leonard taylor,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,171
-Omarr Norman-Lott,DL,KC,95.0,omarr normanlott,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,172
-Tyler Davis,DL,LAR,95.0,tyler davis,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,173
-Jerry Tillery,DL,IND,95.0,jerry tillery,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,174
-Aeneas Peebles,DL,BAL,95.0,aeneas peebles,2.0,674.0,674.0,-4.487500000000011,Tier 5,175
-Mike Morris,DL,SEA,95.0,mike morris,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,176
-Jalen McLeod,DL,JAX,95.0,jalen mcleod,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,177
-Jack Heflin,DL,NYJ,95.0,jack heflin,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,178
-Elijah Williams,DL,MIN,95.0,elijah williams,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,179
-Gabe Hall,DL,PHI,95.0,gabe hall,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,180
-Larrell Murchison,DL,LAR,95.0,larrell murchison,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,181
-Jordan Jackson,DL,DEN,95.0,jordan jackson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,182
+Levi Onwuzurike,DL,DET,95.0,levi onwuzurike,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,163
+DeWayne Carter,DL,BUF,95.0,dewayne carter,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,164
+Chris McClellan,DL,GB,95.0,chris mcclellan,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,165
+Darrell Jackson Jr.,DL,NYJ,95.0,darrell jackson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,166
+George Gumbs Jr.,DL,IND,95.0,george gumbs,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,167
+Omarr Norman-Lott,DL,KC,95.0,omarr normanlott,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,168
+Domonique Orange,DL,MIN,95.0,domonique orange,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,169
+Jack Heflin,DL,NYJ,95.0,jack heflin,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,170
+Wesley Williams,DL,JAX,95.0,wesley williams,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,171
+Naquan Jones,DL,HOU,95.0,naquan jones,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,172
+Thomas Booker IV,DL,LV,95.0,thomas booker,2.0,681.0,681.0,-4.487500000000011,Tier 5,173
+Rylie Mills,DL,SEA,95.0,rylie mills,2.0,695.0,695.0,-4.487500000000011,Tier 5,174
+Mike Morris,DL,SEA,95.0,mike morris,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,175
+Elijah Williams,DL,MIN,95.0,elijah williams,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,176
+Eric Gregory,DL,NE,95.0,eric gregory,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,177
+Rakeem Nunez-Roches,DL,TB,95.0,rakeem nunezroches,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,178
+Aeneas Peebles,DL,BAL,95.0,aeneas peebles,2.0,674.0,674.0,-4.487500000000011,Tier 5,179
+Tyler Davis,DL,LAR,95.0,tyler davis,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,180
+Jalen McLeod,DL,JAX,95.0,jalen mcleod,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,181
+Larrell Murchison,DL,LAR,95.0,larrell murchison,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,182
 Ty Hamilton,DL,LAR,95.0,ty hamilton,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,183
-Thomas Booker IV,DL,LV,95.0,thomas booker,2.0,681.0,681.0,-4.487500000000011,Tier 5,184
-Rylie Mills,DL,SEA,95.0,rylie mills,2.0,695.0,695.0,-4.487500000000011,Tier 5,185
-Wesley Williams,DL,JAX,95.0,wesley williams,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,186
-Mekhi Wingo,DL,DET,95.0,mekhi wingo,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 3,187
-Gabriel Rubio,DL,PIT,95.0,gabriel rubio,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,188
-Al-Quadin Muhammad,DL,TB,95.0,alquadin muhammad,2.0,691.0,691.0,-4.487500000000011,Tier 5,189
-C.J. Okoye,DL,NYG,95.0,cj okoye,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,190
-Jordan Jefferson,DL,MIA,95.0,jordan jefferson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,191
-Mason Reiger,DL,PHI,95.0,mason reiger,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,192
-Rakeem Nunez-Roches,DL,TB,95.0,rakeem nunezroches,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,193
-Tyler Lacy,DL,DET,95.0,tyler lacy,2.0,682.0,682.0,-4.487500000000011,Tier 5,194
-James Thompson Jr.,DL,SF,95.0,james thompson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,195
-John Ridgeway III,DL,NO,95.0,john ridgeway,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,196
+Nazir Stackhouse,DL,TEN,95.0,nazir stackhouse,2.0,671.0,671.0,-4.487500000000011,Tier 5,184
+Nick Barrett,DL,LAC,95.0,nick barrett,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 3,185
+John Ridgeway III,DL,NO,95.0,john ridgeway,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,186
+Tyler Lacy,DL,DET,95.0,tyler lacy,2.0,682.0,682.0,-4.487500000000011,Tier 5,187
+Jordan Jackson,DL,DEN,95.0,jordan jackson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,188
+Gabe Hall,DL,PHI,95.0,gabe hall,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,189
+Al-Quadin Muhammad,DL,TB,95.0,alquadin muhammad,2.0,691.0,691.0,-4.487500000000011,Tier 5,190
+Mason Reiger,DL,PHI,95.0,mason reiger,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,191
+Dawuane Smoot,DL,NYG,95.0,dawuane smoot,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,192
+Gabriel Rubio,DL,PIT,95.0,gabriel rubio,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,193
+Ahmed Hassanein,DL,DET,95.0,ahmed hassanein,2.0,696.0,696.0,-4.487500000000011,Tier 4,194
+TeRah Edwards,DL,CAR,95.0,terah edwards,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 3,195
+Mekhi Wingo,DL,DET,95.0,mekhi wingo,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 3,196
 Ty Robinson,DL,PHI,95.0,ty robinson,2.0,675.0,675.0,-4.487500000000011,Tier 5,197
-Dawuane Smoot,DL,NYG,95.0,dawuane smoot,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,198
-Nazir Stackhouse,DL,TEN,95.0,nazir stackhouse,2.0,671.0,671.0,-4.487500000000011,Tier 5,199
-Wesley Bailey,DL,LAR,95.0,wesley bailey,2.0,685.0,685.0,-4.487500000000011,Tier 5,200
-Jer'Zhan Newton,DL,WAS,95.0,jerzhan newton,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,201
-Brandon Pili,DL,SEA,95.0,brandon pili,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,202
-Ahmed Hassanein,DL,DET,95.0,ahmed hassanein,2.0,696.0,696.0,-4.487500000000011,Tier 4,203
-Naquan Jones,DL,HOU,95.0,naquan jones,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,204
-Nick Barrett,DL,LAC,95.0,nick barrett,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 3,205
-Eric Gregory,DL,NE,95.0,eric gregory,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,206
-TeRah Edwards,DL,CAR,95.0,terah edwards,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 3,207
+Anthony Campbell,DL,GB,95.0,anthony campbell,2.0,685.0,685.0,-4.487500000000011,Tier 3,198
+Brandon Pili,DL,SEA,95.0,brandon pili,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 4,199
+Jerry Tillery,DL,IND,95.0,jerry tillery,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,200
+James Thompson Jr.,DL,SF,95.0,james thompson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,201
+Wesley Bailey,DL,LAR,95.0,wesley bailey,2.0,685.0,685.0,-4.487500000000011,Tier 5,202
+C.J. Okoye,DL,NYG,95.0,cj okoye,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,203
+Jordan Jefferson,DL,MIA,95.0,jordan jefferson,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,204
+Jer'Zhan Newton,DL,WAS,95.0,jerzhan newton,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,205
+Aaron Hall,DL,CAR,95.0,aaron hall,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,206
+Leonard Taylor III,DL,NE,95.0,leonard taylor,2.0,9999999.0,9999999.0,-4.487500000000011,Tier 5,207
 Dalton Schultz,TE,HOU,175.95,dalton schultz,1.0,98.0,59.0,-4.5,Tier 5,208
 Chuba Hubbard,RB,CAR,154.8,chuba hubbard,1.0,66.0,48.5,-4.600000000000023,Tier 5,209
 Josiah Trotter,LB,TB,135.9,josiah trotter,1.0,332.0,332.0,-4.924999999999983,Tier 4,210
 Byron Murphy II,DL,SEA,94.48750000000001,byron murphy,1.0,368.0,368.0,-5.0,Tier 5,211
 Demario Davis,LB,NYJ,135.5625,demario davis,1.0,386.0,386.0,-5.262499999999989,Tier 4,212
 Quay Walker,LB,LV,135.325,quay walker,1.0,177.0,177.0,-5.5,Tier 4,213
-Trey Amos,DB,WAS,120.0,trey amos,1.0,677.0,677.0,-5.587500000000006,Tier 4,214
+Jordan Hancock,DB,BUF,120.0,jordan hancock,1.0,9999999.0,9999999.0,-5.587500000000006,Tier 4,214
 Joshua Williams,DB,TEN,120.0,joshua williams,1.0,9999999.0,9999999.0,-5.587500000000006,Tier 4,215
 Jordan Howden,DB,NO,120.0,jordan howden,1.0,9999999.0,9999999.0,-5.587500000000006,Tier 4,216
-Jordan Hancock,DB,BUF,120.0,jordan hancock,1.0,9999999.0,9999999.0,-5.587500000000006,Tier 4,217
+Trey Amos,DB,WAS,120.0,trey amos,1.0,677.0,677.0,-5.587500000000006,Tier 4,217
 Tykee Smith,DB,TB,119.61250000000001,tykee smith,1.0,235.0,235.0,-5.974999999999994,Tier 4,218
 Cleveland Browns,DEF,CLE,188.0,cleveland browns,1.0,160.0,87.0,-6.0,Tier 4,219
-Chris Godwin Jr.,WR,TB,132.89999999999998,chris godwin,4.0,88.0,63.5,-6.000000000000028,Tier 5,220
+Chris Godwin Jr.,WR,TB,132.89999999999998,chris godwin,5.0,88.0,63.5,-6.000000000000028,Tier 5,220
 Makai Lemon,WR,PHI,132.7,makai lemon,2.0,91.0,72.5,-6.200000000000017,Tier 5,221
 Carl Granderson,DL,NO,93.2125,carl granderson,1.0,285.0,285.0,-6.275000000000006,Tier 5,222
 Trenton Simpson,LB,BAL,134.25,trenton simpson,1.0,9999999.0,9999999.0,-6.574999999999989,Tier 4,223
@@ -230,10 +230,10 @@ Eric Wilson,LB,MIN,133.3875,eric wilson,1.0,389.0,389.0,-7.4375,Tier 5,228
 Jakobi Meyers,WR,JAX,131.3,jakobi meyers,2.0,77.0,61.5,-7.599999999999994,Tier 5,229
 Cooper DeJean,DB,PHI,117.6,cooper dejean,1.0,215.0,215.0,-7.987500000000011,Tier 5,230
 Josh Downs,WR,KC,130.5,josh downs,2.0,111.0,79.5,-8.400000000000006,Tier 5,231
-Travis Hunter,DB,JAX,116.75,travis hunter,1.0,104.0,90.5,-8.837500000000006,Tier 5,232
-Will Lee III,DB,CAR,116.75,will lee,2.0,9999999.0,9999999.0,-8.837500000000006,Tier 5,233
-Jalen Coker,WR,CAR,130.0,jalen coker,2.0,132.0,96.5,-8.900000000000006,Tier 5,234
-Antoine Winfield Jr.,DB,TB,116.6875,antoine winfield,1.0,310.0,310.0,-8.900000000000006,Tier 5,235
+Will Lee III,DB,CAR,116.75,will lee,2.0,9999999.0,9999999.0,-8.837500000000006,Tier 5,232
+Travis Hunter,DB,JAX,116.75,travis hunter,1.0,104.0,90.5,-8.837500000000006,Tier 5,233
+Antoine Winfield Jr.,DB,TB,116.6875,antoine winfield,1.0,310.0,310.0,-8.900000000000006,Tier 5,234
+Jalen Coker,WR,CAR,130.0,jalen coker,2.0,132.0,96.5,-8.900000000000006,Tier 5,235
 Devin Lloyd,LB,CAR,131.60000000000002,devin lloyd,1.0,212.0,212.0,-9.224999999999966,Tier 5,236
 Michael Pittman Jr.,WR,PIT,129.60000000000002,michael pittman,4.0,107.0,71.0,-9.299999999999983,Tier 5,237
 Jevón Holland,DB,NYG,116.25,jevón holland,1.0,581.0,581.0,-9.337500000000006,Tier 5,238
@@ -263,7 +263,7 @@ Blake Corum,RB,LAR,145.5,blake corum,1.0,68.0,51.5,-13.900000000000034,Tier 5,26
 Detroit Lions,DEF,DET,180.0,detroit lions,1.0,162.0,86.0,-14.0,Tier 4,262
 Danielle Hunter,DL,HOU,85.30000000000001,danielle hunter,1.0,174.0,174.0,-14.1875,Tier 5,263
 Akheem Mesidor,DL,LAC,85.25,akheem mesidor,2.0,330.0,330.0,-14.237500000000011,Tier 5,264
-KC Concepcion Jr.,WR,CLE,124.5,kc concepcion,1.0,111.0,81.5,-14.400000000000006,Tier 5,265
+KC Concepcion Jr.,WR,CLE,124.5,kc concepcion,2.0,111.0,81.5,-14.400000000000006,Tier 5,265
 Devon Witherspoon,DB,SEA,111.0125,devon witherspoon,1.0,276.0,276.0,-14.575000000000003,Tier 5,266
 Juwan Johnson,TE,NO,165.75,juwan johnson,1.0,103.0,61.0,-14.699999999999989,Tier 5,267
 Dane Belton,DB,NYJ,110.775,dane belton,1.0,999.0,999.0,-14.8125,Tier 5,268
@@ -293,9 +293,9 @@ Laiatu Latu,DL,IND,78.95,laiatu latu,1.0,272.0,272.0,-20.53750000000001,Tier 5,2
 Josh Sweat,DL,ARI,78.92500000000001,josh sweat,1.0,422.0,422.0,-20.5625,Tier 5,292
 Marques Sigle,DB,SF,105.0,marques sigle,1.0,999.0,999.0,-20.587500000000006,Tier 5,293
 Quinyon Mitchell,DB,PHI,104.75,quinyon mitchell,1.0,999.0,999.0,-20.837500000000006,Tier 5,294
-Reed Blankenship,DB,HOU,104.1875,reed blankenship,1.0,458.0,458.0,-21.400000000000006,Tier 5,295
-Nick Emmanwori,DB,SEA,104.1875,nick emmanwori,1.0,203.0,203.0,-21.400000000000006,Tier 5,296
+Nick Emmanwori,DB,SEA,104.1875,nick emmanwori,1.0,203.0,203.0,-21.400000000000006,Tier 5,295
+Reed Blankenship,DB,HOU,104.1875,reed blankenship,1.0,458.0,458.0,-21.400000000000006,Tier 5,296
 Julian Love,DB,SEA,104.05000000000001,julian love,1.0,327.0,327.0,-21.537499999999994,Tier 5,297
 Derrick Brown,DL,CAR,77.8875,derrick brown,1.0,473.0,473.0,-21.60000000000001,Tier 5,298
 Zach Allen,DL,DEN,77.76250000000002,zach allen,1.0,409.0,409.0,-21.724999999999994,Tier 5,299
-Malaki Starks,DB,BAL,103.85,malaki starks,1.0,266.0,266.0,-21.73750000000001,Tier 5,300
+TJ Parker,DL,BUF,77.75,tj parker,2.0,9999999.0,9999999.0,-21.73750000000001,Tier 5,300
