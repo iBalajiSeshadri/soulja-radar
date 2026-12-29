@@ -1,10 +1,4 @@
 {
-  "CeeDee Lamb": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "NFL news, live updates: Steelers to start rookie QB Drew Allar in Week 17, CeeDee Lamb dealing with concussion. Follow along with the latest NFL news and injury updates coming out...",
-    "source_url": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-140206473.html"
-  },
   "Bucky Irving": {
     "multiplier": 1.0,
     "type": "BEAT",
@@ -20,8 +14,8 @@
   "Tyler Shough": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "QB - NO \u00bb Rankings \u00bb Stats \u00bb More News Tyler Shough (shoulder) will not play in Week 17 Mon, Dec 28th 3:19pm EST By Chris Schommer Tyler Shough (shoulder) will not play in Week 17...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "Saints QB Tyler Shough will not play this week, head coach Kellen Moore said on Monday. That rules Shough out of Sunday's Week 17 game at the Falcons. Shough was ruled out of the...",
+    "source_url": "https://www.footballguys.com/news"
   },
   "Mike Evans": {
     "multiplier": 1.0,
@@ -32,8 +26,8 @@
   "DJ Moore": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "WR - BUF \u00bb Rankings \u00bb Stats \u00bb More News DJ Moore (knee) receives good news on injury Mon, Dec 28th 1:23pm EST By Ari Koslow Bills coach Joe Brady said \"it was all good news\" about...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "NEWS Moore shakes off knee injury, catches 46-yard TD as Bills inch toward top seed DJ Moore suffered what appeared to be a game-ending left knee injury in the third quarter. But...",
+    "source_url": "https://www.nfl.com/news/"
   },
   "Carnell Tate": {
     "multiplier": 1.0,
@@ -44,26 +38,38 @@
   "Bijan Robinson": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "RB - ATL \u00bb Rankings \u00bb Stats \u00bb More News Bijan Robinson (knee) considered day-to-day Mon, Dec 28th 1:12pm EST By Ari Koslow Falcons coach Kevin Stefanski said Bijan Robinson is...",
+    "note": "Bijan Robinson suffers knee injury in Week 15. RB considered day-to-day ahead of Week 16 vs. Tampa Bay Kevin Stefanski says Bijan Robinson is \u201cstiff, swollen, but we\u2019ll see how...",
+    "source_url": "https://www.fftoday.com/news/index.php?Item=17249"
+  },
+  "Travis Hunter": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "WR - JAC \u00bb Rankings \u00bb Stats \u00bb More News Travis Hunter (thumb) day-to-day Tue, Dec 29th 12:32am EST By Ari Koslow Jaguars coach Liam Coen said Travis Hunter remains day-to-day with...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "Drake London": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "WR - ATL \u00bb Rankings \u00bb Stats \u00bb More News Drake London (concussion) considered day-to-day Mon, Dec 28th 1:13pm EST By Ari Koslow Falcons coach Kevin Stefanski said Drake London is...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "Drake London limited, Bijan Robinson misses Wednesday. Falcons stars nursing injuries Falcons are listing Bijan Robinson as a non-participant in today\u2019s practice due to his knee...",
+    "source_url": "https://www.fftoday.com/news/index.php?Item=17251"
+  },
+  "Kyle Hamilton": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Ravens S Kyle Hamilton (groin) did not participate in Monday's walkthrough. Hamilton left Sunday's game against the Browns with the groin injury and did not return. He was one of...",
+    "source_url": "https://www.footballguys.com/news"
+  },
+  "Jahmyr Gibbs": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Jahmyr Gibbs Eclipses century mark in scrimmage yards RB Detroit Lions December 28, 2026 Gibbs rushed 25 times for 94 yards and a touchdown and brought in four of six targets for...",
+    "source_url": "https://www.rotowire.com/football/news.php"
   },
   "Dalton Kincaid": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "TE - BUF \u00bb Rankings \u00bb Stats \u00bb More News Dalton Kincaid (hip) receives good news on injury Mon, Dec 28th 1:26pm EST By Ari Koslow Bills coach Joe Brady said the team got good news...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Amon-Ra St. Brown": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Amon-Ra St. Brown: True game-time decision Monday. St. Brown (ribs) remains a game-time decision for Monday night's game against the Giants, Lisa Salters of ESPN reports. Visit...",
-    "source_url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332"
+    "note": "There was \"all good news coming back from the game\" on Bills TE Dalton Kincaid (hip) following Friday's win over the Broncos. The Bills will see how practice goes this week ahead...",
+    "source_url": "https://www.footballguys.com/news"
   },
   "Kyle Monangai": {
     "multiplier": 1.0,
@@ -71,29 +77,23 @@
     "note": "MRIs and additional opinions revealed that running back Kyle Monangai avoided an ACL tear when he suffered a knee injury in Chicago's Christmas Day win over Green Bay.",
     "source_url": "https://www.nfl.com/news/"
   },
-  "Brian Thomas Jr.": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Jaguars WR Brian Thomas Jr. left Sunday night's 30-24 win over the Cowboys late in the game with a hamstring injury. Thomas had an early touchdown overturned on review during...",
-    "source_url": "https://www.footballguys.com/news"
-  },
   "Malik Willis": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Malik Willis Could be shut down for season QB Miami Dolphins Groin December 28, 2026 Following Sunday's 22-20 loss to the Chargers, coach Jeff Hafley noted Monday that Willis --...",
-    "source_url": "https://www.rotowire.com/football/news.php"
+    "note": "Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, NFL Network's Ian Rapoport reported on Monday. Head coach Jeff Hafley said Monday...",
+    "source_url": "https://www.footballguys.com/news"
   },
   "Chase Brown": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "RB - CIN \u00bb Rankings \u00bb Stats \u00bb More News Chase Brown (ankle) to be evaluated next few days Mon, Dec 28th 1:39pm EST By Ari Koslow Bengals RB Chase Brown will be evaluated over the...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "Chase Brown Questionable Week 16. Ankle injury Bengals RB Chase Brown was a full participant at Thursday's practice. First time he has been full all week. Officially listed as...",
+    "source_url": "https://www.fftoday.com/news/index.php?Item=17254"
   },
   "Drake Maye": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Drake Maye Won't practice this week after all QB New England Patriots Lower Leg December 28, 2026 Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice...",
-    "source_url": "https://www.rotowire.com/football/news.php"
+    "note": "NEWS NFLN: Maye expected back at Pats practice this week, could play in Week 18 Drake Maye may be returning for a Patriots postseason run. The New England quarterback is likely to...",
+    "source_url": "https://www.nfl.com/news/"
   },
   "Jeremiyah Love": {
     "multiplier": 1.0,
@@ -116,8 +116,8 @@
   "Quinshon Judkins": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Browns RB Quinshon Judkins returned to the lineup in Sunday's Week 16 game against the Ravens but was \"significantly out-snapped\" by RB Dylan Sampson. RB Raheim \"Rocket\" Sanders...",
-    "source_url": "https://www.footballguys.com/news"
+    "note": "Quinshon Judkins Out, Denzel Boston Questionable Judkins out for second straight week By: Mike Krueger | Dec 18 2026, 1:21 pm",
+    "source_url": "https://www.fftoday.com/news/index.php"
   },
   "Trevor Lawrence": {
     "multiplier": 1.0,
@@ -137,17 +137,53 @@
     "note": "Jaguars WR Parker Washington (shoulder) is full go this week per Liam Coen. Jacksonville slated to get their top pass catcher back this week. ( James Palmer on X ) FFToday's Take:...",
     "source_url": "https://www.fftoday.com/news/index.php"
   },
-  "Jahmyr Gibbs": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Jahmyr Gibbs said ankle feels good after practicing today. He and HC Dan Campbell will talk tomorrow about how he\u2019s feeling and his availability for Sunday but talking to Gibbs...",
-    "source_url": "https://www.fftoday.com/news/index.php"
-  },
   "Travis Etienne Jr.": {
     "multiplier": 1.0,
     "type": "BEAT",
     "note": "Fantasy football stock watch: Sell Cam Ward, buy Travis Etienne By: Adam Aizer Travis Etienne seizes the Saints backfield, Rashee Rice slips out of must-start territory ...",
     "source_url": "https://www.cbssports.com/fantasy/football/draft-prep/"
+  },
+  "Sam LaPorta": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Sam LaPorta Three catches in Week 16 win TE Detroit Lions December 28, 2026 LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday...",
+    "source_url": "https://www.rotowire.com/football/news.php"
+  },
+  "Jameson Williams": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Jameson Williams Records 100 scrimmage yards in win WR Detroit Lions December 28, 2026 Williams brought in all six targets for 94 yards and rushed once for six yards in the Lions'...",
+    "source_url": "https://www.rotowire.com/football/news.php"
+  },
+  "Cam Skattebo": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Cam Skattebo Minimal role in loss RB New York Giants December 28, 2026 Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10...",
+    "source_url": "https://www.rotowire.com/football/news.php"
+  },
+  "Malik Nabers": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Malik Nabers Frustrating night in loss WR New York Giants December 28, 2026 Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10...",
+    "source_url": "https://www.rotowire.com/football/news.php"
+  },
+  "Isaiah Likely": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Isaiah Likely Highly productive in Week 16 loss TE New York Giants December 28, 2026 Likely brought in seven of 11 targets for 96 yards and a touchdown in the Giants' 17-10 loss...",
+    "source_url": "https://www.rotowire.com/football/news.php"
+  },
+  "Jared Goff": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Jared Goff Records one TD pass on MNF QB Detroit Lions December 28, 2026 Goff was 24-for-32 passing for 275 yards, one touchdown and no interceptions and fumbled twice (one lost)...",
+    "source_url": "https://www.rotowire.com/football/news.php"
+  },
+  "Detroit Lions": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "NFL Week 16 Recap: New York Giants 10, Detroit Lions 17 NFL The Detroit Lions held off the New York Giants 17\u201310 in Week 16 on December 28, 2026. Lions outgained the Giants, 353...",
+    "source_url": "https://www.pff.com/news"
   },
   "Baltimore Ravens": {
     "multiplier": 1.0,
@@ -173,12 +209,6 @@
     "note": "With NFL training camp season upon us, Kevin Patra provides a refresher on the Minnesota Vikings' roster changes, position battles and notable subplots.",
     "source_url": "https://www.nfl.com/news/"
   },
-  "Detroit Lions": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "With NFL training camp season upon us, Kevin Patra provides a refresher on the Detroit Lions' roster changes, position battles and notable subplots.",
-    "source_url": "https://www.nfl.com/news/"
-  },
   "Atlanta Falcons": {
     "multiplier": 1.0,
     "type": "BEAT",
@@ -191,23 +221,11 @@
     "note": "With NFL training camp season upon us, Jeremy Bergman provides a refresher on the Philadelphia Eagles' roster changes, position battles and notable subplots.",
     "source_url": "https://www.nfl.com/news/"
   },
-  "Cleveland Browns": {
+  "Joe Burrow": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "NFL Week 16 Recap: Cleveland Browns 20, Baltimore Ravens 23 NFL The Baltimore Ravens edged the Cleveland Browns 23\u201320 in Week 16 on December 27, 2026. Ravens outgained the Browns,...",
-    "source_url": "https://www.pff.com/news"
-  },
-  "Chris Godwin Jr.": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Buccaneers WR Chris Godwin Jr. played 40 snaps in Sunday's Week 16 game against the Falcons, while WR Jalen McMillan played only nine.",
-    "source_url": "https://www.footballguys.com/news"
-  },
-  "Jacksonville Jaguars": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Jacksonville Jaguars WR Parker Washington caught 1 pass for 4 yards on 7 targets in Sunday's 30-24 win over the Dallas Cowboys. He was projected for 14.7 fantasy points (half-PPR)...",
-    "source_url": "https://www.footballguys.com/news"
+    "note": "Bengals QB Joe Burrow says he got trapped under giant American flag before Saturday&#39;s win over Colts: &#39;I just took a squat and accepted my fate&#39;. While warming up...",
+    "source_url": "https://sports.yahoo.com/nfl/article/bengals-qb-joe-burrow-says-he-got-trapped-under-giant-american-flag-before-saturdays-win-over-colts-i-just-took-a-squat-and-accepted-my-fate-045312445.html"
   },
   "Marvin Harrison Jr.": {
     "multiplier": 1.0,
@@ -227,34 +245,46 @@
     "note": "Biggest Fantasy Football Busts of the Week - Fantasy Outlooks for Brock Purdy, Josh Jacobs, Parker Washington, Trey McBride. Week 16 of the 2026 NFL season delivered a little bit...",
     "source_url": "https://www.rotoballer.com/biggest-busts-fantasy-football-week-16-disappointments-2026/2032619"
   },
-  "Quentin Johnston": {
+  "Cleveland Browns": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+18858 adds in 24h)",
-    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
-  },
-  "Khalil Shakir": {
-    "multiplier": 1.04,
-    "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+16047 adds in 24h)",
+    "note": "Waiver Surge (+56056 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Fernando Mendoza": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+15968 adds in 24h)",
+    "note": "Waiver Surge (+26176 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
-  "Brenton Strange": {
+  "Khalil Shakir": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+13167 adds in 24h)",
+    "note": "Waiver Surge (+22716 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Quentin Johnston": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+19103 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Jacksonville Jaguars": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+14892 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "CeeDee Lamb": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "Questionable (Shoulder)",
+    "source_url": "https://www.rotowire.com/football/player/"
   },
   "Tyler Lacy": {
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
-    "note": "Questionable (Shoulder)",
+    "note": "Questionable (Finger)",
     "source_url": "https://www.rotowire.com/football/player/"
   },
   "Eric Gregory": {
@@ -323,18 +353,6 @@
     "note": "Active starting LB projection on FFToday depth chart",
     "source_url": "https://www.fftoday.com"
   },
-  "Travis Hunter": {
-    "multiplier": 1.0,
-    "type": "INJURY_ALERT",
-    "note": "Out (Thumb)",
-    "source_url": "https://www.rotowire.com/football/player/"
-  },
-  "Kyle Hamilton": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Active starting DB projection on FFToday depth chart",
-    "source_url": "https://www.fftoday.com"
-  },
   "Jacob Rodriguez": {
     "multiplier": 1.0,
     "type": "BEAT",
@@ -359,16 +377,16 @@
     "note": "Out (Hamstring)",
     "source_url": "https://www.rotowire.com/football/player/"
   },
+  "Brian Thomas Jr.": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "Questionable (Hamstring)",
+    "source_url": "https://www.rotowire.com/football/player/"
+  },
   "Daiyan Henley": {
     "multiplier": 1.0,
     "type": "BEAT",
     "note": "Active starting LB projection on FFToday depth chart",
-    "source_url": "https://www.fftoday.com"
-  },
-  "Josh Sweat": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Active starting DL projection on FFToday depth chart",
     "source_url": "https://www.fftoday.com"
   },
   "Alontae Taylor": {
@@ -400,6 +418,12 @@
     "type": "BEAT",
     "note": "Active starting DB projection on FFToday depth chart",
     "source_url": "https://www.fftoday.com"
+  },
+  "Dean Lowry": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "Out (Coach's Decision)",
+    "source_url": "https://www.rotowire.com/football/player/"
   },
   "Jack Heflin": {
     "multiplier": 1.0,
@@ -455,12 +479,6 @@
     "note": "Active starting DL projection on FFToday depth chart",
     "source_url": "https://www.fftoday.com"
   },
-  "Laiatu Latu": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Active starting DL projection on FFToday depth chart",
-    "source_url": "https://www.fftoday.com"
-  },
   "DeForest Buckner": {
     "multiplier": 1.0,
     "type": "BEAT",
@@ -486,12 +504,6 @@
     "source_url": "https://www.fftoday.com"
   },
   "Quinnen Williams": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Active starting DL projection on FFToday depth chart",
-    "source_url": "https://www.fftoday.com"
-  },
-  "Travon Walker": {
     "multiplier": 1.0,
     "type": "BEAT",
     "note": "Active starting DL projection on FFToday depth chart",
@@ -701,7 +713,19 @@
     "note": "Active starting DB projection on FFToday depth chart",
     "source_url": "https://www.fftoday.com"
   },
+  "Nick Emmanwori": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Active starting DB projection on FFToday depth chart",
+    "source_url": "https://www.fftoday.com"
+  },
   "Quentin Lake": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Active starting DB projection on FFToday depth chart",
+    "source_url": "https://www.fftoday.com"
+  },
+  "Julian Love": {
     "multiplier": 1.0,
     "type": "BEAT",
     "note": "Active starting DB projection on FFToday depth chart",
@@ -773,22 +797,40 @@
     "note": "Active starting DB projection on FFToday depth chart",
     "source_url": "https://www.fftoday.com"
   },
-  "Jordan Meredith": {
+  "Mykel Williams": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Jets put OL Jordan Meredith on injured reserve. The Jets will not have offensive lineman Jordan Meredith available for the final two games of their season.",
-    "source_url": "https://sports.yahoo.com/nfl/articles/jets-put-ol-jordan-meredith-212340954.html"
+    "note": "DT - SF \u00bb Rankings \u00bb Stats \u00bb More News Mykel Williams in concussion protocol Tue, Dec 29th 12:23am EST By Ari Koslow 49ers coach Kyle Shanahan said Mykel Williams is in concussion...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+  },
+  "Brian Branch": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "S - DET \u00bb Rankings \u00bb Stats \u00bb More News Brian Branch in concussion protocol Tue, Dec 29th 12:21am EST By Ari Koslow Lions coach Dan Campbell said Brian Branch is in concussion...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "TreVeyon Henderson": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "TreVeyon Henderson May practice this week RB New England Patriots Illness December 28, 2026 Coach Mike Vrabel noted Monday that there's a chance Henderson (illness) could practice...",
-    "source_url": "https://www.rotowire.com/football/news.php"
+    "note": "Patriots RB TreVeyon Henderson (illness) has a chance to be activated from injured reserve this week, head coach Mike Vrabel said on Monday. Henderson was ruled out for Sunday's...",
+    "source_url": "https://www.footballguys.com/news"
+  },
+  "Isaac TeSlaa": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Who Should I Start for Week 16? Isaac TeSlaa, Jameson Williams, Cam Skattebo, Tyrone Tracy Jr., Sam LaPorta, Isaiah Likely, Amon-Ra St. Brown, Malachi Fields, Malik Nabers. Who...",
+    "source_url": "https://www.rotoballer.com/who-should-i-start-for-week-16-isaac-teslaa-jameson-williams-cam-skattebo-tyrone-tracy-jr-sam-laporta-isaiah-likely-amon-ra-st-brown-malachi-fields-malik-nabers-2/2031623"
   },
   "Shavon Revel Jr.": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "CB - DAL \u00bb Rankings \u00bb Stats \u00bb More News Shavon Revel Jr. (ankle) out for season Mon, Dec 28th 1:07pm EST By Ari Koslow Cowboys CB Shavon Revel Jr suffered a dislocated ankle and...",
+    "note": "CB - DAL \u00bb Rankings \u00bb Stats \u00bb More News Shavon Revel Jr. (ankle) to undergo surgery Tuesday Tue, Dec 29th 12:25am EST By Ari Koslow Cowboys coach Brian Schottenheimer said Shavon...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+  },
+  "Lamar Jackson": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "QB - BAL \u00bb Rankings \u00bb Stats \u00bb More News Lamar Jackson (thumb) will not return this season Tue, Dec 29th 12:16am EST By Ari Koslow Ravens coach Jesse Minter confirmed that QB Lamar...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "Davante Adams": {
@@ -803,6 +845,12 @@
     "note": "Sources: #Packers TE Tucker Kraft suffered a significant MCL tear that likely requires surgery. Almost certainly, his season is over. ( Ian Rapoport on X ) FFToday's Take: Kraft...",
     "source_url": "https://www.fftoday.com/news/index.php"
   },
+  "Jon Gaines II": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "IOL - ARI \u00bb Rankings \u00bb Stats \u00bb More News Jon Gaines II placed on IR Tue, Dec 29th 12:12am EST By Ari Koslow The Cardinals placed Jon Gaines II on injured reserve. (Source: Darren...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+  },
   "Saquon Barkley": {
     "multiplier": 1.0,
     "type": "BEAT",
@@ -815,101 +863,59 @@
     "note": "The Cardinals will start Kedon Slovis at QB on Sunday against the Jets and Carson Beck will be the backup, coach Mike LaFleur said today. ( Josh Weinfuss on X ) FFToday's Take:...",
     "source_url": "https://www.fftoday.com/news/index.php"
   },
-  "Josh Jobe": {
+  "Payton Turner": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "CB - SEA \u00bb Rankings \u00bb Stats \u00bb More News Josh Jobe (knee) hopeful to return in Week 17 Mon, Dec 28th 1:22pm EST By Ari Koslow Seahawks coach Mike Macdonald said the team is...",
+    "note": "DE - FA \u00bb Rankings \u00bb Stats \u00bb More News Payton Turner waived by Lions Tue, Dec 29th 12:28am EST By Ari Koslow The Lions have waived edge rusher Payton Turner with an injury...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
-  "Emmanuel Forbes Jr.": {
+  "J.J. McCarthy": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "CB - LAR \u00bb Rankings \u00bb Stats \u00bb More News Emmanuel Forbes Jr. suffers dislocated elbow Mon, Dec 28th 1:19pm EST By Ari Koslow Rams CB Emmanuel Forbes Jr. dislocated his elbow in...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "J.J. McCarthy Suffers hand injury late Monday QB New York Giants Hand December 28, 2026 McCarthy sustained an apparent right hand injury in Monday's loss to the Lions after his...",
+    "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Tyler Linderbaum": {
+  "Chris Hubbard": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Tyler Linderbaum C | LV 2H ago Raiders' Tyler Linderbaum: Undergoes season-ending surgery By RotoWire Staff Linderbaum is expected to undergo season-ending bicep surgery, Ryan...",
+    "note": "Chris Hubbard OT | DET 38M ago Lions' Chris Hubbard: Slated for MRI By RotoWire Staff Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports. Hubbard...",
     "source_url": "https://www.cbssports.com/fantasy/football/players/news/all/"
   },
-  "Anthony Richardson Sr.": {
+  "Samaje Perine": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "QB - IND \u00bb Rankings \u00bb Stats \u00bb More News Anthony Richardson Sr. to remain starting quarterback Mon, Dec 28th 3:24pm EST By Chris Schommer Anthony Richardson Sr. will remain the...",
+    "note": "Running Back Fantasy Football Waiver Wire Pickups for Week 17 - Samaje Perine, Justice Hill, Audric Estime, Tank Bigsby. Congratulations to all of you who are now planning your...",
+    "source_url": "https://www.rotoballer.com/running-back-waiver-wire-pickups-fantasy-football-week-17-2026/2028738"
+  },
+  "Ian Thomas": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "TE - LV \u00bb Rankings \u00bb Stats \u00bb More News Ian Thomas catches season-high eight passes in win Mon, Dec 28th 10:18pm EST By Garrett Ball Ian Thomas caught all eight of his targets for...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Dax Hill": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "S - CIN \u00bb Rankings \u00bb Stats \u00bb More News Dax Hill in concussion protocol Mon, Dec 28th 1:38pm EST By Ari Koslow Bengals S Dax Hill is in concussion protocol. (Source: Charlie...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Josh Cameron": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Jaguars WR Josh Cameron was injured on a play in the third quarter of Sunday's game against the Cowboys with 11:01 left. No return designation has been posted yet.",
-    "source_url": "https://www.footballguys.com/news"
-  },
-  "Shemar Stewart": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "DT - CIN \u00bb Rankings \u00bb Stats \u00bb More News Shemar Stewart (knee) week-to-week Mon, Dec 28th 1:37pm EST By Ari Koslow Bengals DL Shemar Stewart is considered week-to-week with a knee...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Cedric Johnson": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "DE - CIN \u00bb Rankings \u00bb Stats \u00bb More News Cedric Johnson (shoulder) considered week-to-week Mon, Dec 28th 1:40pm EST By Ari Koslow Bengals DL Cedric Johnson is considered...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Christian Elliss": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "LB - NE \u00bb Rankings \u00bb Stats \u00bb More News Christian Elliss placed in concussion protocol Mon, Dec 28th 1:09pm EST By Ari Koslow Patriots coach Mike Vrabel said LB Christian Elliss is...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Carlos Washington Jr.": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Carlos Washington Jr. RB | MIA 30M ago Carlos Washington: Let go by Miami By RotoWire Staff The Dolphins waived Washington on Monday. Washington appeared in four games for Miami...",
-    "source_url": "https://www.cbssports.com/fantasy/football/players/news/all/"
   },
   "Mike Hall Jr.": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "#Browns Denzel Boston is questionable and Mike Hall and Quinshon Judkins are ruled out for the #Giants game. All have/had concussions. Boston has a quad too. ( Mary Kay Cabot on X...",
-    "source_url": "https://www.fftoday.com/news/index.php"
-  },
-  "Pat Freiermuth": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "TE - PIT \u00bb Rankings \u00bb Stats \u00bb More News Pat Freiermuth (knee/hamstring) hopeful to return in Week 17 Mon, Dec 28th 1:08pm EST By Ari Koslow Pat Freiermuth said he is hopeful to...",
+    "note": "DT - CLE \u00bb Rankings \u00bb Stats \u00bb More News Mike Hall Jr. (concussion) expected to practice this week Tue, Dec 29th 12:31am EST By Ari Koslow Browns DL Mike Hall Jr. is expected to...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
-  "Jeremiah Trotter Jr.": {
+  "Mike Washington Jr.": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Jeremiah Trotter Jr. LB | PHI 2H ago Eagles' Jeremiah Trotter: Sustains season ending knee injury By RotoWire Staff Trotter sustained a torn ACL in the Eagles ' Thursday night...",
-    "source_url": "https://www.cbssports.com/fantasy/football/players/news/all/"
-  },
-  "Damien Lewis": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "OG - CAR \u00bb Rankings \u00bb Stats \u00bb More News Damien Lewis (knee) week-to-week Mon, Dec 28th 2:46pm EST By Ari Koslow Damien Lewis is considered week-to-week with a knee injury....",
+    "note": "RB - LV \u00bb Rankings \u00bb Stats \u00bb More News Mike Washington Jr. runs for 28 yards in win Mon, Dec 28th 10:15pm EST By Garrett Ball Mike Washington Jr. ran seven times for 28 yards in...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "Luke Schoonmaker": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Cowboys TE Luke Schoonmaker was injured on a play in the first quarter of Sunday's game against the Jaguars with 2:40 left. No return designation has been posted yet.",
-    "source_url": "https://www.footballguys.com/news"
+    "note": "TE - DAL \u00bb Rankings \u00bb Stats \u00bb More News Luke Schoonmaker (ankle) out for season Tue, Dec 29th 12:14am EST By Ari Koslow Cowboys TE Luke Schoonmaker suffered a high-ankle sprain...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "Zach Charbonnet": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "RB - SEA \u00bb Rankings \u00bb Stats \u00bb More News Zach Charbonnet (concussion) hopeful to return in Week 17 Mon, Dec 28th 1:21pm EST By Ari Koslow Seahawks coach Mike Macdonald said the...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "Seahawks | Seahawks 'optimistic' Zach Charbonnet returns against Carolina (2026-12-28 13:13:20) [ jump to this story ]",
+    "source_url": "https://www.footballguys.com/news"
   },
   "Colby Parkinson": {
     "multiplier": 1.0,
@@ -917,17 +923,11 @@
     "note": "Rams TE Colby Parkinson suffered a hip/psoas injury in Friday's loss to the Seahawks and will be monitored this week, coach Sean McVay said on Monday. The Rams play at the...",
     "source_url": "https://www.footballguys.com/news"
   },
-  "Micah Parsons": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Packers DE Micah Parsons played 60 percent of the defensive snaps in Friday's loss to the Bears and remains \"very much on a pitch count.\"",
-    "source_url": "https://www.footballguys.com/news"
-  },
   "Justin Reid": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Chiefs signing safety Justin Reid to the practice squad. A member of Kansas City\u2019s last two Super Bowl winning squads is returning.",
-    "source_url": "https://sports.yahoo.com/nfl/articles/chiefs-signing-safety-justin-reid-214500395.html"
+    "note": "S - KC \u00bb Rankings \u00bb Stats \u00bb More News Justin Reid signs with Chiefs practice squad Tue, Dec 29th 12:26am EST By Ari Koslow The Chiefs are signing veteran safety Justin Reid to...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "Drew Allar": {
     "multiplier": 1.0,
@@ -956,14 +956,14 @@
   "Sean McVay": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Fantasy Impact: Rams head coach Sean McVay said Forbes will be evaluated this week.",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+    "note": "Sean McVay on Davante Adams : \"Even if it might not be in the normal snap count that he's accustomed to playing, I think his impact and some of the different things that we would...",
+    "source_url": "https://www.fftoday.com/news/index.php"
   },
   "Ollie Gordon II": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Ollie Gordon II not expected to play Week 15. Ankle injury #Dolphins RB Ollie Gordon II, questionable with an ankle injury, is not expected to play today, source says. (Ian...",
-    "source_url": "https://www.fftoday.com/news/index.php?Item=17244"
+    "note": "Ollie Gordon II returned to practice today and said he plans to play Sunday (obviously, medical side needs to OK this). Said ankle has improved. ( Barry Jackson on X ) FFToday's...",
+    "source_url": "https://www.fftoday.com/news/index.php"
   },
   "Caleb Douglas": {
     "multiplier": 1.0,
@@ -971,100 +971,88 @@
     "note": "Dolphins WR Caleb Douglas (quad) is day-to-day, per coach Jeff Hafley. ( Miami Herald - C. Isaiah Smalls ) FFToday's Take: Douglas presumably checked out OK after the battery of...",
     "source_url": "https://www.fftoday.com/news/index.php"
   },
-  "Lucky Jackson": {
+  "Tyrone Tracy Jr.": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "The Lions elevated WRs Cedrick Wilson Jr. and Lucky Jackson from the practice squad on Monday for Monday night's game against the Giants, with WR Amon-Ra St. Brown (broken ribs)...",
-    "source_url": "https://www.footballguys.com/news"
+    "note": "Tyrone Tracy Outpaces Skattebo in loss RB New York Giants December 28, 2026 Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants'...",
+    "source_url": "https://www.rotowire.com/football/news.php"
   },
   "Dan Campbell": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Per head coach Dan Campbell, there is less concern around St. Brown aggravating his rib injury and more about pain management. His official status may not be known until the Lions...",
-    "source_url": "https://www.cbssports.com/fantasy/football/players/news/all/"
-  },
-  "Cole Payton": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Cole Payton Remains QB 2, could still see playing time QB Philadelphia Eagles December 28, 2026 Eagles head coach Nick Sirianni said Monday that the offense could run special...",
+    "note": "December 28, 2026 Lions head coach Dan Campbell said after Monday's 17-10 win against the Giants that Gibbs is dealing with \"a little bit of a hip contusion,\" Jeremy Reisman of...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Nick Sirianni": {
+  "Jameis Winston": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "December 28, 2026 Eagles head coach Nick Sirianni said Monday that the offense could run special packages designed for Payton despite his role as QB No. 2, Olivia Reiner of The...",
+    "note": "Jameis Winston Fills in late for McCarthy QB New York Giants December 28, 2026 Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit. ANALYSIS...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Kellen Moore": {
+  "Tyler Goodson": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Fantasy Impact: Shough will remain sidelined for a fifth consecutive game for head coach Kellen Moore as he continues to work through the shoulder injury, with Spencer Rattler to...",
-    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
-  },
-  "Carson Beck": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Carson Beck Confirmed starter for Week 17 QB Arizona Cardinals December 28, 2026 Head coach Mike LaFleur confirmed Monday that Beck will be the Cardinals' starting quarterback...",
+    "note": "Tyler Goodson Eight touches in return RB Dallas Cowboys December 28, 2026 Goodson turned seven carries into 21 yards and caught his lone target for five yards during the Cowboys'...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Jack Bech": {
+  "Dylan Laube": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Jack Bech No targets in return WR Las Vegas Raiders December 28, 2026 Bech did not get any targets or touches in Sunday's 16-10 win over the Titans. ANALYSIS Subscribe now to...",
+    "note": "Dylan Laube Could be set for increased opportunities RB Las Vegas Raiders December 28, 2026 Laube caught his only target for nine yards during Sunday's 16-10 win over the Titans....",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Xavier Restrepo": {
+  "Matt Hibner": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Xavier Restrepo Drops TD pass in Week 16 loss WR Tennessee Titans December 28, 2026 Restrepo caught four of nine passes for 30 yards during the Titans' 16-10 loss to the Raiders...",
+    "note": "Matt Hibner Season-high four catches in Week 16 OT win TE Baltimore Ravens December 28, 2026 Hibner brought in all four of his targets for 18 yards during the Ravens' 23-20...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Raheim Sanders": {
+  "Isaiah Williams": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Raheim Sanders Limited role in Week 16 overtime loss RB Cleveland Browns December 28, 2026 Sanders logged one carry for three yards, caught his lone target for one yard and...",
+    "note": "Isaiah Williams Scores touchdown during blowout win WR New York Jets December 28, 2026 Williams reeled in his only target for a 22-yard touchdown during Sunday's 34-0 win over the...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Tommy Tremble": {
+  "Simi Fehoko": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Tommy Tremble Crashes back to earth in Week 16 victory TE Carolina Panthers December 28, 2026 Tremble did not catch any of his three targets and rushed once for minus-1 yard in...",
+    "note": "Simi Fehoko Two receptions in Week 16 loss WR Arizona Cardinals December 28, 2026 Fehoko caught two of three passes for 11 yards during the Cardinals' 41-16 loss to the Saints on...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Adonai Mitchell": {
+  "Mitchell Evans": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Adonai Mitchell Lays goose egg despite heavy workload WR New York Jets December 28, 2026 Mitchell did not log a target or a touch during Sunday's 34-0 shutout of the Patriots....",
+    "note": "Mitchell Evans No targets in Week 16 win TE Carolina Panthers December 28, 2026 Evans wasn't targeted in Sunday's 16-6 win over the Steelers. ANALYSIS Subscribe now to instantly...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Eli Raridon": {
+  "Corey Kiner": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Eli Raridon No catches in Week 16 defeat TE New England Patriots December 28, 2026 Raridon did not get any targets or touches Sunday in a blowout loss to the Jets. ANALYSIS...",
+    "note": "Corey Kiner Nine carries in shutout loss RB New England Patriots December 28, 2026 Kiner rushed nine times for 24 yards while adding 101 yards as a kick returner in Sunday's 34-0...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Reggie Virgil": {
+  "Chris Blair": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Reggie Virgil Can't continue momentum in Week 16 WR Arizona Cardinals December 28, 2026 Virgil caught two of seven targets for 25 yards in Sunday's loss to New Orleans. ANALYSIS...",
+    "note": "Chris Blair Two catches against Tampa Bay WR Atlanta Falcons December 28, 2026 Blair caught both of his targets for 10 yards during the Falcons' 26-9 loss to the Buccaneers on...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Jaylen Wright": {
+  "Khalil Herbert": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Jaylen Wright Works as No. 3 RB in Week 16 RB Miami Dolphins December 28, 2026 Wright gained 13 yards on his only carry and didn't record any targets during Sunday's loss to the...",
+    "note": "Khalil Herbert Busy as kickoff returner RB Atlanta Falcons December 28, 2026 Herbert caught two of three passes for 12 yards and returned six kickoffs for 161 yards during the...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Jalen McMillan": {
+  "David Njoku": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Jalen McMillan Opportunities drop off in Week 16 win WR Tampa Bay Buccaneers December 28, 2026 McMillan did not log any targets or touches in Sunday's 26-9 win over the Falcons....",
+    "note": "David Njoku Two catches against Miami TE Los Angeles Chargers December 28, 2026 Njoku finished Sunday's 22-20 win over the Dolphins with two catches (on five targets) for 21...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
-  "Mike Vrabel": {
+  "DeMario Douglas": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "December 28, 2026 Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports. ANALYSIS Subscribe now to...",
+    "note": "DeMario Douglas Three yards against Jets WR New England Patriots December 28, 2026 Douglas caught one of three targets for three yards in Sunday's 34-0 loss to the Jets. ANALYSIS...",
     "source_url": "https://www.rotowire.com/football/news.php"
   },
   "Cincinnati Bengals": {
@@ -1085,22 +1073,40 @@
     "note": "With NFL training camp season upon us, Michael Baca provides a refresher on the Carolina Panthers' roster changes, position battles and notable subplots.",
     "source_url": "https://www.nfl.com/news/"
   },
-  "Shedeur Sanders": {
+  "Tre Watson": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "QB - CLE \u00bb Rankings \u00bb Stats \u00bb More News Shedeur Sanders to remain Browns starter in Week 17 Mon, Dec 28th 2:44pm EST By Ari Koslow Browns head coach Todd Monken said the team is...",
+    "note": "TE - MIA \u00bb Rankings \u00bb Stats \u00bb More News Tre Watson signs with Dolphins Tue, Dec 29th 12:34am EST By Ari Koslow The Dolphins signed TE Tre Watson to their active roster. (Source:...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
-  "Bud Dupree": {
+  "Myles Bryant": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "LB - CIN \u00bb Rankings \u00bb Stats \u00bb More News Bud Dupree will be available in Week 17 Mon, Dec 28th 1:41pm EST By Ari Koslow Bengals LB Bud Dupree will be available for Thursday\u2019s game...",
+    "note": "CB - SEA \u00bb Rankings \u00bb Stats \u00bb More News Myles Bryant signs with Seahawks practice squad Tue, Dec 29th 12:33am EST By Ari Koslow The Seahawks signed CB Myles Bryant to their...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
-  "Joe Brady": {
+  "Sebastian Castro": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Bills coach Joe Brady said the team got good news back on the injury status of Dalton Kincaid. (Source: Jay Skurski on Twitter )",
+    "note": "CB - FA \u00bb Rankings \u00bb Stats \u00bb More News Sebastian Castro waived by Steelers Tue, Dec 29th 12:28am EST By Ari Koslow The Steelers waived DB Sebastian Castro. (Source: Pittsburgh...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+  },
+  "Zach Davidson": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "TE - BUF \u00bb Rankings \u00bb Stats \u00bb More News Zach Davidson signs with Bills Tue, Dec 29th 12:27am EST By Ari Koslow The Bills signed TE Zach Davidson to their active roster. (Source:...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+  },
+  "Carson Beck": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "QB - ARI \u00bb Rankings \u00bb Stats \u00bb More News Carson Beck to remain starter for Cardinals in Week 17 Tue, Dec 29th 12:12am EST By Ari Koslow Carson Beck will start for the Cardinals in...",
+    "source_url": "https://www.fantasypros.com/nfl/player-news.php"
+  },
+  "Matt Gay": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "K - LV \u00bb Rankings \u00bb Stats \u00bb More News Matt Gay goes for 10 kicking points in win Mon, Dec 28th 10:21pm EST By Garrett Ball Matt Gay hit three of four field goal attempts and his...",
     "source_url": "https://www.fantasypros.com/nfl/player-news.php"
   },
   "Sean Tucker": {
@@ -1127,71 +1133,41 @@
     "note": "NFL Week 16 Recap: Tennessee Titans 10, Las Vegas Raiders 16 NFL The Las Vegas Raiders held off the Tennessee Titans 16\u201310 in Week 16 on December 27, 2026. Raiders outgained the...",
     "source_url": "https://www.pff.com/news"
   },
+  "Kyle Shanahan": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "49ers head coach Kyle Shanahan said on Monday he is hopeful rookie WR De'Zhaun Stribling (ankle) will be back on the practice field on Wednesday after a productive week. Stribling...",
+    "source_url": "https://www.footballguys.com/news"
+  },
+  "Ben Sauls": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Ben Sauls\u2019 fourth quarter buys him another week as Giants kicker after early miss. Ben Sauls made the Giants put down the phone for the time being.",
+    "source_url": "https://sports.yahoo.com/nfl/articles/ben-sauls-fourth-quarter-buys-054323694.html"
+  },
+  "Lucky Jackson": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "The Lions elevated WRs Cedrick Wilson Jr. and Lucky Jackson from the practice squad on Monday for Monday night's game against the Giants, with WR Amon-Ra St. Brown (broken ribs)...",
+    "source_url": "https://www.footballguys.com/news"
+  },
+  "Mike Vrabel": {
+    "multiplier": 1.0,
+    "type": "BEAT",
+    "note": "Patriots head coach Mike Vrabel said on Monday that QB Drake Maye (fibula) won't practice this week.",
+    "source_url": "https://www.footballguys.com/news"
+  },
   "Todd Bowles": {
     "multiplier": 1.0,
     "type": "BEAT",
     "note": "Buccaneers head coach Todd Bowles is still not closing the door on RB Bucky Irving returning this season. Bowles said on Monday that the team has no intention of taking Irving off...",
     "source_url": "https://www.footballguys.com/news"
   },
-  "Jonnu Smith": {
+  "John Harbaugh": {
     "multiplier": 1.0,
     "type": "BEAT",
-    "note": "Packers TE Jonnu Smith \"seemed to take over the TE1 spot\" in Friday's loss to the Bears, after the job had been split between Smith and TE Mark Redman since TE Tucker Kraft's...",
-    "source_url": "https://www.footballguys.com/news"
-  },
-  "Dallas Cowboys": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Dallas Cowboys QB Dak Prescott completed 26 of 41 passes for 287 yards with 3 touchdowns and 2 interceptions in Sunday's 30-24 loss to the Jacksonville Jaguars. He was projected...",
-    "source_url": "https://www.footballguys.com/news"
-  },
-  "Elic Ayomanor": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Titans WR Elic Ayomanor led all Tennessee wide receivers with 60 snaps in Sunday's 16-10 loss to the Raiders.",
-    "source_url": "https://www.footballguys.com/news"
-  },
-  "Tre Tucker": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Las Vegas Raiders WR Tre Tucker caught 1 pass for 8 yards on 2 targets in Sunday's 16-10 win over the Tennessee Titans. He was projected for 9.3 fantasy points (half-PPR) and...",
-    "source_url": "https://www.footballguys.com/news"
-  },
-  "Zach Davidson": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Bills sign TE Zach Davidson to active roster. The Bills are signing tight end Zach Davidson to the active roster, the team announced Monday.",
-    "source_url": "https://sports.yahoo.com/nfl/articles/bills-sign-te-zach-davidson-214221909.html"
-  },
-  "Mike McCarthy": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Steelers HC Mike McCarthy reaffirms grip on play-calling duties after ugly loss to Panthers, says it&#39;s &#39;time for action and accountability&#39;. Despite scrutiny, McCarthy...",
-    "source_url": "https://sports.yahoo.com/nfl/article/steelers-hc-mike-mccarthy-reaffirms-grip-on-play-calling-duties-after-ugly-loss-to-panthers-says-its-time-for-action-and-accountability-212304522.html"
-  },
-  "Miami Dolphins": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Fins Up, Fins Down | Winners and losers from Miami Dolphins Week 16 defeat. We\u2019re nearing the finish the line, Fins fans. Give yourselves a hand.",
-    "source_url": "https://sports.yahoo.com/nfl/articles/fins-fins-down-winners-losers-210500437.html"
-  },
-  "Buffalo Bills": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Buffalo Bills enter Week 17 as huge road favorites over Miami Dolphins. The Buffalo Bills enter Week 17 as huge road favorites over the Miami Dolphins at Hard Rock Stadium",
-    "source_url": "https://sports.yahoo.com/betting/articles/buffalo-bills-enter-week-17-205420570.html"
-  },
-  "Kyle Shanahan": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Too much is being made about Kyle Shanahan\u2019s decision not to call a timeout before halftime. 49ers head coach Kyle Shanahan defended his decision to not call a timeout before...",
-    "source_url": "https://sports.yahoo.com/nfl/articles/too-much-being-made-kyle-203000813.html"
-  },
-  "Isaac TeSlaa": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Who Should I Start for Week 16? Isaac TeSlaa, Jameson Williams, Cam Skattebo, Tyrone Tracy Jr., Sam LaPorta, Isaiah Likely, Amon-Ra St. Brown, Malachi Fields, Malik Nabers. Who...",
-    "source_url": "https://www.rotoballer.com/who-should-i-start-for-week-16-isaac-teslaa-jameson-williams-cam-skattebo-tyrone-tracy-jr-sam-laporta-isaiah-likely-amon-ra-st-brown-malachi-fields-malik-nabers-2/2031623"
+    "note": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry. In the first quarter of Monday night&#39;s loss to the Lions, Giants running back Cam...",
+    "source_url": "https://sports.yahoo.com/nfl/articles/second-quarter-sideline-exchange-john-052525302.html"
   },
   "Mike Gesicki": {
     "multiplier": 1.0,
@@ -1199,112 +1175,118 @@
     "note": "Tight Ends Fantasy Football Waiver Wire Pickups - Week 17 TE Options Include Juwan Johnson, Mike Gesicki, Tommy Tremble, Brevyn Spann-Ford, more. The fantasy football playoffs are...",
     "source_url": "https://www.rotoballer.com/tight-end-te-waiver-wire-pickups-fantasy-football-week-17-2026/2032727"
   },
-  "Samaje Perine": {
-    "multiplier": 1.0,
-    "type": "BEAT",
-    "note": "Running Back Fantasy Football Waiver Wire Pickups for Week 17 - Samaje Perine, Justice Hill, Audric Estime, Tank Bigsby. Congratulations to all of you who are now planning your...",
-    "source_url": "https://www.rotoballer.com/running-back-waiver-wire-pickups-fantasy-football-week-17-2026/2028738"
-  },
   "Cade Klubnik": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+144900 adds in 24h)",
+    "note": "Waiver Surge (+148572 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Audric Estime": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+60270 adds in 24h)",
+    "note": "Waiver Surge (+100230 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Spencer Rattler": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+58208 adds in 24h)",
+    "note": "Waiver Surge (+87336 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Savion Williams": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+48671 adds in 24h)",
-    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
-  },
-  "Malachi Fields": {
-    "multiplier": 1.04,
-    "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+36510 adds in 24h)",
+    "note": "Waiver Surge (+73360 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Las Vegas Raiders": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+25734 adds in 24h)",
+    "note": "Waiver Surge (+50898 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
-  "Jacory Croskey-Merritt": {
+  "Malachi Fields": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+17829 adds in 24h)",
-    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
-  },
-  "Tyrone Tracy Jr.": {
-    "multiplier": 1.04,
-    "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+15110 adds in 24h)",
-    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
-  },
-  "Tay Martin": {
-    "multiplier": 1.04,
-    "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+15056 adds in 24h)",
-    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
-  },
-  "Emanuel Wilson": {
-    "multiplier": 1.04,
-    "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+14265 adds in 24h)",
+    "note": "Waiver Surge (+29375 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Sione Vaki": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+14028 adds in 24h)",
-    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
-  },
-  "Tank Bigsby": {
-    "multiplier": 1.04,
-    "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+13783 adds in 24h)",
+    "note": "Waiver Surge (+27832 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "San Francisco 49ers": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+13248 adds in 24h)",
+    "note": "Waiver Surge (+24258 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
-  "Pat Bryant": {
+  "Konata Mumpfield": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+12584 adds in 24h)",
+    "note": "Waiver Surge (+24201 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
-  "Ryan Flournoy": {
+  "Buffalo Bills": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+12112 adds in 24h)",
+    "note": "Waiver Surge (+23146 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
-  "Jalin Hyatt": {
+  "Emanuel Wilson": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+12105 adds in 24h)",
+    "note": "Waiver Surge (+20016 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Antonio Williams": {
     "multiplier": 1.04,
     "type": "WAIVER_SURGE",
-    "note": "Waiver Surge (+10630 adds in 24h)",
+    "note": "Waiver Surge (+19902 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Jacory Croskey-Merritt": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+19818 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Ryan Flournoy": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+17280 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Pat Bryant": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+16376 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Tank Bigsby": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+15344 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Chase McLaughlin": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+14128 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Tay Martin": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+13536 adds in 24h)",
+    "source_url": "https://www.rotoballer.com/nfl/player-news?player="
+  },
+  "Jordyn Tyson": {
+    "multiplier": 1.04,
+    "type": "WAIVER_SURGE",
+    "note": "Waiver Surge (+13320 adds in 24h)",
     "source_url": "https://www.rotoballer.com/nfl/player-news?player="
   },
   "Jake Hummel": {
@@ -1353,6 +1335,12 @@
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
     "note": "IR (Knee)",
+    "source_url": "https://www.rotowire.com/football/player/"
+  },
+  "Tyrus Wheat": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "Out (Coach's Decision)",
     "source_url": "https://www.rotowire.com/football/player/"
   },
   "LaJohntay Wester": {
@@ -1449,6 +1437,12 @@
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
     "note": "IR (Knee)",
+    "source_url": "https://www.rotowire.com/football/player/"
+  },
+  "Jordan Meredith": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "IR (Undisclosed)",
     "source_url": "https://www.rotowire.com/football/player/"
   },
   "Johnny Wilson": {
@@ -1805,6 +1799,12 @@
     "note": "Out (Undisclosed)",
     "source_url": "https://www.rotowire.com/football/player/"
   },
+  "Dominic Zvada": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "Out (Coach's Decision)",
+    "source_url": "https://www.rotowire.com/football/player/"
+  },
   "Kingsley Jonathan": {
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
@@ -1839,6 +1839,12 @@
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
     "note": "Questionable (Ankle)",
+    "source_url": "https://www.rotowire.com/football/player/"
+  },
+  "Ennis Rakestraw Jr.": {
+    "multiplier": 1.0,
+    "type": "INJURY_ALERT",
+    "note": "Out (Coach's Decision)",
     "source_url": "https://www.rotowire.com/football/player/"
   },
   "DeAngelo Malone": {
@@ -1880,7 +1886,7 @@
   "Isiah Pacheco": {
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
-    "note": "Questionable (Ankle) - Sprain",
+    "note": "Out (Ankle) - Sprain",
     "source_url": "https://www.rotowire.com/football/player/"
   },
   "Jake Ferguson": {
@@ -1905,12 +1911,6 @@
     "multiplier": 1.0,
     "type": "INJURY_ALERT",
     "note": "PUP (Quadriceps) - Surgery",
-    "source_url": "https://www.rotowire.com/football/player/"
-  },
-  "Jager Burton": {
-    "multiplier": 1.0,
-    "type": "INJURY_ALERT",
-    "note": "Out (Coach's Decision)",
     "source_url": "https://www.rotowire.com/football/player/"
   }
 }
